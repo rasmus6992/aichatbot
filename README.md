@@ -1,5 +1,8 @@
 # AI Document Chatbot — PHP, MySQL and OpenAI
 
+DEMO: https://rasmus6992.com/randomaistuff/aichatbot/
+
+
 A category-based, document-grounded chatbot that can be embedded on another website with one script tag. Administrators create categories, upload `.txt` or text-based `.pdf` documents, and the application stores extracted text in MySQL. Visitors select a category and ask questions; the backend retrieves relevant document chunks and instructs the OpenAI model to answer only from that context.
 
 ## Features
